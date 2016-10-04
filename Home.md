@@ -1,5 +1,7 @@
 MVC 공부
 
+회원가입하기 및 로그인페이지 만들기
+
 제일 생각을 많이 했었던 DoRegister..
 
 Customer customer = new Customer(id,password,name,gender,email);
