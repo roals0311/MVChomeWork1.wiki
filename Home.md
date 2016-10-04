@@ -20,13 +20,13 @@ CustomerService에 있는 addCustomer함수에
 
 아이디와 패스워드가 원래 있었는지를 알아야 하므로 중복체크를 해야함.
 
- : CustomerService에 있는 login함수
+ CustomerService에 있는 login함수
 
 public Customer login(String id, String password){
 
 		if(id != null || password != null)   
 			
-		return (customers.get(id.toLowerCase()));
+		        return (customers.get(id.toLowerCase()));
 		
 		else
 			return null;
